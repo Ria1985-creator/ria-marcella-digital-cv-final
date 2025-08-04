@@ -1,0 +1,150 @@
+/* Author: Marcella Ria
+   project: Digital CV
+   Inspired by Springboard Curriculum
+   All code written by me unless otherwise noted.
+   */
+/* Reset & Box Model Setup */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+/* Body Styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;
+  color: chocolate;;
+  padding: 20px;
+}
+/* link Styling */
+a {
+  color: darkolivegreen;;
+  text-decoration: none;
+}
+a:hover {
+  color: chocolate;
+  text-decoration: underline;
+}
+/* Header Section */
+header {
+  text-align: center;
+  padding: 20px 0;
+}
+header h1{
+  animation:slideIn 1s ease-in-out forwards;
+}
+@keyframes slideIn {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    font-size: 2.5rem;
+    color: seagreen;
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+header p {
+  font-size: 1rem;
+  color: chocolate;;
+}
+/* Profile Picture */
+.profile-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid dimgray;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  transition: transform 0.4s ease-in-out;
+}
+.profile-pic:hover {
+  transform: scale(1.05);
+}
+/* Headings */
+h2 {
+  font-size: 1.5rem;
+  color: darkolivegreen;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+/* Sections */
+section {
+  background-color: white;
+  padding:20px;
+  margin: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  max-width: 800px;
+}
+/* Experience Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th,td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+th {
+  background-color: wheat;
+}
+/* Skills List */
+ul.skills {
+  list-style-type: square;
+  padding-left: 20px;
+}
+u1.skills li {
+  margin-bottom: 5px;
+}
+/* Projects Section */
+.projects h2 {
+  margin-top: 20px;
+}
+.projects ul {
+  list-style: disc inside;
+}.projects li {
+  margin-bottom: 10px;
+}
+/* contact Form*/
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+input, textarea {
+  padding: 10px;
+  border: 1px solid emerald;;
+  border-radius: 5px;
+}
+button {
+  background-color: seagreen;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: backgroud-color 0.3s ease-out;
+}
+button:hover {
+  background-color: darkOliveGreen;
+}
+/* Media layout (Mobile under 480) */
+ @media screen and (max-width: 480px) {
+    body {
+      padding: 10px;
+    }
+    header h1 {
+      font-size: 2rem;
+    }.profile-pic {
+      width: 60px;
+      height: 60px;
+    }
+    h2 {
+      font-size: 1.25rem;
+    }
+ }
